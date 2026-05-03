@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+/* 
+  Replace your old tailwind.config.js here. 
+  Tailwind v4 automatically converts these CSS variables into utility classes!
+*/
+@theme {
+  /* Example: Creates `bg-brand-primary`, `text-brand-primary`, etc. */
+  --color-brand-primary: #2563eb;
+  --color-brand-accent: #f59e0b;
+
+  /* Example: Creates `font-heading` */
+  --font-heading: 'Outfit', sans-serif;
+
+  /* Example: Creates `p-128`, `m-128`, `w-128`, etc. */
+  --spacing-128: 32rem;
+
+  /* Example: Creates `rounded-super` */
+  --radius-super: 2rem;
+}
+
+/* Your custom CSS goes below */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  /* Example of applying your custom theme variables directly in CSS */
+  background-color: var(--color-brand-primary); 
+}
