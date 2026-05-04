@@ -1,42 +1,58 @@
 export default function HeroSection() {
   return (
-    <section className="bg-white py-10 px-4 text-center border-b-4 border-orange-500">
-      <div className="max-w-md mx-auto">
+    <section className="bg-slate-50 py-12 px-4 text-center border-b-4 border-amber-500">
+      <div className="max-w-xl mx-auto">
+        {/* Trust Badge / Urgency */}
+        <div className="inline-block bg-amber-100 text-amber-800 text-xs font-bold px-3 py-1 rounded-full mb-4 uppercase tracking-widest">
+          Limited Stock Available in Lagos & Abuja
+        </div>
 
-        <h1 className="text-3xl md:text-4xl font-extrabold text-gray-900 mb-2">
-          Stay Cool Anywhere – Rechargeable Portable Fan with 12-Hour Battery
+        <h1 className="text-3xl md:text-5xl font-black text-slate-900 mb-4 leading-tight">
+          Say Goodbye to "No Light" & Expensive Fuel Forever!
         </h1>
 
-        <p className="text-lg text-gray-600 mb-6 font-medium">
-          Perfect for home, office, travel & power outages.
+        <p className="text-lg md:text-xl text-slate-700 mb-8 font-semibold">
+          Power your Fridge, AC, Plasma TV, and Pump Price-Free with the <span className="text-amber-600">Colar 3600W</span> Heavy-Duty Solar Generator.
         </p>
 
-        <div className="bg-black h-64 rounded-xl mb-6 overflow-hidden shadow-lg relative">
+        {/* Video/Product Showcase */}
+        <div className="bg-slate-900 h-72 md:h-96 rounded-2xl mb-8 overflow-hidden shadow-2xl relative border-4 border-white">
           <video
-            src="/fodable.mp4"
+            src="/cola.mp4" 
             autoPlay
             loop
             muted
             playsInline
             className="w-full h-full object-cover"
           />
+          <div className="absolute top-4 right-4 bg-red-600 text-white px-3 py-1 rounded font-bold text-sm">
+            Silent Operation - No Noise!
+          </div>
         </div>
 
-        <div className="mb-6">
-          <p className="text-sm text-gray-500 line-through">
-            Normal Price: ₦55,000
+        {/* Pricing Psychology: High Value + Massive Discount */}
+        <div className="mb-8 p-4 bg-white rounded-xl shadow-sm border border-slate-200">
+          <p className="text-base text-slate-500 line-through">
+            Market Price: ₦1,550,000
           </p>
-          <p className="text-3xl font-black text-red-600">
-            Promo Price: ₦35,000
+          <p className="text-4xl md:text-5xl font-black text-red-600">
+            Promo Price: ₦959,999
+          </p>
+          <p className="text-sm font-bold text-green-600 mt-2">
+            ✓ Includes Free 400W Solar Panel + Installation Guide
           </p>
         </div>
 
         <a
           href="#order-form"
-          className="block w-full bg-orange-600 text-white font-bold text-xl py-4 rounded-lg shadow-lg hover:bg-orange-700 transition animate-pulse"
+          className="block w-full bg-green-600 text-white font-extrabold text-2xl py-5 rounded-xl shadow-xl hover:bg-green-700 transition transform hover:scale-105 active:scale-95 border-b-4 border-green-800"
         >
-          Order Now – Pay on Delivery
+          ORDER NOW — PAY ON DELIVERY
         </a>
+        
+        <p className="mt-4 text-slate-500 text-sm flex items-center justify-center gap-2">
+          <span>🛡️ 2-Year Warranty</span> • <span>🚚 Fast Nationwide Delivery</span>
+        </p>
       </div>
     </section>
   );

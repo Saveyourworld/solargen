@@ -1,4 +1,4 @@
-import { useState } from "react"; // 1. Added import
+import { useState } from "react";
 import HeroSection from "./HeroSection";
 import Testimonials from "./Testimonials";
 import Features from "./Features";
@@ -7,18 +7,36 @@ import OrderForm from "./OrderForm";
 import Footer from "./Footer";
 
 function App() {
-  // 2. Define the state here (null means no modal is open)
+  // Define the state for the legal modals in the footer
   const [openModal, setOpenModal] = useState<"privacy" | "terms" | null>(null);
 
   return (
-    <div className="bg-gray-50 text-gray-800 font-sans antialiased">
+    /* 
+      Updated to 'slate' tones for a high-end tech feel. 
+      'selection:bg-amber-100' adds a nice solar-branded touch when highlighting text.
+    */
+    <div className="min-h-screen bg-slate-50 text-slate-900 font-sans antialiased selection:bg-amber-100 selection:text-amber-900">
+      
+      {/* 1. Attention-grabbing entry with the Solar Hero */}
       <HeroSection />
+
+      {/* 2. Social Proof - Crucial for high-ticket items in Nigeria */}
       <Testimonials />
+
+      {/* 3. Deep Dive into the 3600W Specs */}
       <Features />
+
+      {/* 4. What's in the Box? (Panels, Cables, Generator Unit) */}
       <ProductBox />
-      <OrderForm />
-      {/* 3. Pass the setter function as a prop to Footer */}
+
+      {/* 5. The Conversion Point - Clean & Trustworthy */}
+      <div id="order-form" className="py-12 bg-white">
+         <OrderForm />
+      </div>
+
+      {/* 6. Footer with expanded Warranty & Terms */}
       <Footer openModal={openModal} setOpenModal={setOpenModal} />
+      
     </div>
   );
 }
